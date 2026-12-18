@@ -38,6 +38,15 @@
 с защитной формулировкой и сравнением двух путей (§12).
 Word: [`docs/kadrovoe-deloproizvodstvo/word/Сокращение_магазин_ESSE_Симферополь_пакет_документов.docx`](docs/kadrovoe-deloproizvodstvo/word/Сокращение_магазин_ESSE_Симферополь_пакет_документов.docx)
 
+### Список работников ООО «ВК САТЕРА» по структурным подразделениям
+
+- [`docs/kadrovoe-deloproizvodstvo/spisok-rabotnikov-po-podrazdeleniyam-vk-satera.md`](docs/kadrovoe-deloproizvodstvo/spisok-rabotnikov-po-podrazdeleniyam-vk-satera.md) —
+  список 66 работников по графам «Структурное подразделение / ФИО» в порядке
+  штатного расписания № 1 от 01.01.2026 (13 подразделений, 78 ставок) со сводкой
+  комплектности (занято/вакансии по каждому подразделению, всего 12 вакансий) и
+  перечнем вакантных ставок.
+  Word: [`docs/kadrovoe-deloproizvodstvo/word/Список_работников_по_подразделениям_ВК_САТЕРА.docx`](docs/kadrovoe-deloproizvodstvo/word/Список_работников_по_подразделениям_ВК_САТЕРА.docx)
+
 ### Комплект документов по оценке профессиональных рисков (детский сад, 30 должностей)
 
 Готовый к внедрению комплект: [`docs/detskiy-sad-opr/`](docs/detskiy-sad-opr/)
